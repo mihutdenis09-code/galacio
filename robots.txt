@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mihutdenis09-code.github.io/galacio/sitemap.xml
